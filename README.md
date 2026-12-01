@@ -1,10 +1,8 @@
 # RSA Project — Discrete Structures
 
 **Course:** Discrete Structures  
-**Semester:** Fall 2026  
 **Project:** RSA Encryption and Decryption  
 **Language:** C++17  
-**Group:** Pair of 2 students
 
 ---
 
@@ -181,7 +179,3 @@ It combines number theory algorithms with C++ programming to generate keys, encr
 The project also highlights the importance of using sufficiently large prime numbers to protect RSA encryption.
 
 ---
-
-**Course:** Discrete Structures  
-**Semester:** Fall 2026  
-**Project:** RSA Project
